@@ -18,3 +18,18 @@ const colors = ['red', 'blue', 'green'];
 console.log(colors.includes('blue'))
 console.log(colors.indexOf('green'))
 console.log(colors.indexOf('pink'))
+
+
+// findUser(users, id) 함수를 만드세요. id가 같은 사용자 1명을 find로 return합니다.
+const users = [
+  { id: 1, name: 'John' },
+  { id: 2, name: 'Pete' },
+  { id: 3, name: 'Mary' },
+];
+
+function findUser (users, id) {
+    return users.find((user) => user.id === id )
+}
+
+console.log(findUser(users, 2)); // 기대값: { id: 2, name: 'Pete' }
+console.log(findUser(users, 9)); // 기대값: 직접 예상
