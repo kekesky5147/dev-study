@@ -21,3 +21,8 @@ user.email = 'mina@test.com'
 console.log(user.email)
 // 4) user 전체를 출력해서 2), 3)이 반영됐는지 확인
 console.log(user)
+// isPro(user): plan이 'pro'면 true를 return
+function isPro(user) {
+    return user.plan === 'pro'
+}
+console.log(isPro(user))
