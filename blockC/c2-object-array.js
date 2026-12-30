@@ -27,10 +27,21 @@ console.log(getSenders(messages)); // ['user', 'ai', 'user']
 
 // getUserTexts(messages): user가 보낸 메시지의 text만 return
 
-function getUserTexts(messages){
+function getUserTexts(messages) {
     return messages
     .filter((msg)=>msg.sender==='user')
     .map((msg)=>msg.text)
-    
+
+  // 1) user가 보낸 메시지만 고른다 → ? filter
+  // 2) 고른 것에서 text만 뽑는다 → ? map
+  // 3) 결과를 return
 }
-console.log(getUserTexts(messages)); // ['안녕', '오늘 날씨?']
+
+console.log(getUserTexts(messages))
+
+function getAiTexts (messages){
+    return messages
+    .filter((msg)=>msg.sender==='ai')
+    .map((msg)=>msg.text)
+}
+console.log(getAiTexts(messages))
